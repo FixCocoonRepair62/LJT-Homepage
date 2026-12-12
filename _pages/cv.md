@@ -11,8 +11,8 @@ redirect_from:
 
 Education
 ======
-* Ph.D. in Computer Science, Hong Kong University of Science and Technology, 2024 - Present
-* B.Eng., Shanghai Jiao Tong University, 2020 - 2024
+* Ph.D. in Computer Science, Hong Kong University of Science and Technology, 2024 - Present (Advisor: Professor Junxian He)
+* B.Eng., Shanghai Jiao Tong University, 2020 - 2024 (Undergraduate Advisor: Professor Junxian He)
 
 Research Experience
 ======
@@ -44,6 +44,6 @@ Honors and Awards
 
 Publications
 ======
-  <ul>{% for post in site.publications reversed %}
+  <ul>{% for post in site.posts %}{% endfor %}{% for post in site.publications reversed %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
