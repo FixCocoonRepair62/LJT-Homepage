@@ -44,6 +44,6 @@ Honors and Awards
 
 Publications
 ======
-  <ul>{% for post in site.posts %}{% endfor %}{% for post in site.publications reversed %}
+  <ul>{% for post in site.publications reversed %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
