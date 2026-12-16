@@ -1,0 +1,10 @@
+# Basic Site Settings
+locale                   : "en-US"
+site_theme               : "default"
+title                    : "Junteng Liu"
+title_separator          : "-"
+name                     : &name "Junteng Liu"
+description              : &description "Junteng Liu's academic portfolio"
+url                      : https://fixcocoonrepair62.github.io/LJT-Homepage
+baseurl                  : "/LJT-Homepage"
+repository               : "FixCocoonRepair62/LJT-Homepage"
