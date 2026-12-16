@@ -1,6 +1,0 @@
-url                      : https://example.github.io/[Your Repo Name]
-baseurl                  : "/LJT-Homepage"
-pronouns         : # example: "she/her"  
-location         : 
-employer         : "HKUST"
-bio              : "First-year PhD candidate at HKUST NLP Group."
