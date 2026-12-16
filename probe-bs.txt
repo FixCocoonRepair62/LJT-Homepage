@@ -1,2 +1,0 @@
-excerpt_separator: "\n\n"
-markdown: kramdown
